@@ -1,6 +1,6 @@
 plugins {
     application
-    id("org.panteleyev.jpackageplugin") version "2.1.0"
+    id("org.panteleyev.jpackageplugin") version "2.1.1"
     id("com.gradleup.shadow") version "9.6.1"
 }
 
