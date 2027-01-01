@@ -15,7 +15,7 @@ tasks.test {
 }
 
 dependencies {
-    implementation("com.formdev:flatlaf:3.8")
+    implementation("com.formdev:flatlaf:3.8.1")
 
     implementation("com.google.code.gson:gson:2.15.0")
 
